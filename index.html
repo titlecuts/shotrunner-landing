@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShotRunner — AI-Assisted Production, Coming Soon</title>
+<meta name="description" content="ShotRunner is an AI-assisted visual production system for episodic and narrative content. Site launching soon.">
+<style>
+  :root {
+    --bg: #0b0d10;
+    --fg: #f4f4f2;
+    --muted: #9aa0a6;
+    --accent: #e9573f;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    height: 100%;
+  }
+  .wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 8vh 7vw;
+    max-width: 900px;
+  }
+  .mark {
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    line-height: 1.05;
+    margin: 0 0 1.25rem 0;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  p.lead {
+    font-size: clamp(1rem, 1.6vw, 1.25rem);
+    color: var(--muted);
+    max-width: 620px;
+    line-height: 1.6;
+    margin: 0 0 2.5rem 0;
+  }
+  .contact {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+  }
+  .contact a {
+    color: var(--fg);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .contact a:hover { color: var(--accent); }
+  .footer {
+    position: absolute;
+    bottom: 2rem;
+    left: 7vw;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="mark">ShotRunner</div>
+    <h1>AI-assisted production,<br>built for the shot list.</h1>
+    <p class="lead">
+      ShotRunner governs episodic and narrative content from script to stringout:
+      breaking a script into shots, generating and tracking coverage, and handing
+      off a structured cut ready for finish editing. We're putting the finishing
+      touches on the public site.
+    </p>
+    <div class="contact">
+      <a href="mailto:allan@titlecuts.net">allan@titlecuts.net</a>
+      <a href="https://www.linkedin.com/in/allantitle/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="footer">&copy; <span id="y"></span> TitleCuts, Inc.</div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
